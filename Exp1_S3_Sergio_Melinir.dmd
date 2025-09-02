@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Ejercicio3" id="EE231861-A6D3-8A63-F245-9646F8832EAB" version="3.5">
+<createdBy>Camilo</createdBy>
+<createdTime>2025-09-01 22:03:22 UTC</createdTime>
+<ownerDesignName>Ejercicio3</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>EE231861-A6D3-8A63-F245-9646F8832EAB</designId>
+</OSDM_Design>
